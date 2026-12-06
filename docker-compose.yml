@@ -1,0 +1,8 @@
+services:
+  app:
+    image: traefik:v3.3.4
+    ports:
+      - "35650:8080"
+    volumes:
+      - ./app-data:/etc/traefik
+    restart: unless-stopped
